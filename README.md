@@ -31,6 +31,18 @@ Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c
 - 24x M5 Fan Screws ( possibly will require heatsink insert)
 - 20x M3 Screws for body ( possibly will require heatsink insert)
 - 10x 3D printed parts
+# BOM 
+Item,Component Name,Quantity,Unit Price (INR),Total Price (INR),Purchase / Service Link,Notes
+1,ARCTIC P14 Pro PST 140mm PWM Fan (5-Pack),1,4425,4425,https://www.amazon.in/gp/product/B0DPX94PSL?smid=AJ6SIZC8YQDZX&psc=1,5 fans (Bank A + 2 of Bank B; verify live Amazon.in price)
+2,ARCTIC P14 Pro PST 140mm PWM Fan (Single),1,989,989,https://www.amazon.in/gp/product/B0DPX4T9TK?smid=AJ6SIZC8YQDZX&psc=1,1 fan to complete the 6-fan setup (verify live Amazon.in price)
+3,LotFancy 20x20x1 Air Filter MERV 13 (4-Pack),1,12772,12772,https://www.amazon.in/gp/product/B0BKSS1CRL?smid=A2PQ9TUK44FBRK&psc=1,Uses 2 filters per build + 2 spares (verify live Amazon.in price)
+4,ZORBES 4-Pin 12V PWM Fan Controller (6-Port),1,564,564,https://www.amazon.in/ZORBES%C2%AE-Controller-Supported-Adapter-Powered/dp/B0FMF9QHBL?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3S55Z3ML7GNN5,External speed control dial for both 3-fan PWM banks
+5,LTRONIX 12V 3A SMPS Power Adapter (36W),1,476,476,https://www.amazon.in/LTRONIX-Adapter-Striplight-Compatible-Devices/dp/B0G25RTZ1P?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3RVXALZCOKL5Y,5.5x2.5mm DC barrel plug power supply
+6,Screw Kit (M3/M3.5/M5),1,456,456,,Includes M5 fan mounting screws (fans also ship with 4 screws each)
+7,Custom 3D Printing Service (10 Frame Parts in PETG/PLA+),1,4500,4500,https://robu.in/product/online-3d-printing-service/,Est. ~450-600g total across 10 frame segments
+,SUBTOTAL,,,24182,,Estimated total build cost before deduction (approx. $260 USD at ~93.03 INR/USD)
+,LESS 200 USD DEDUCTION,,,-18605,,Deducting $200 USD (~Rs 18605 at ~93.03 INR/USD) from total ( forge grant)
+,REMAINING COST,,,5577,,The rest (Rs 5577 / ~$60 USD) will be paid using Forge's direct project grant
 # ASSEMBLY
 - Full build instructions on https://github.com/Momentum122/ATMOS-140/blob/main/Documents/Assembly-Guide.md
 
