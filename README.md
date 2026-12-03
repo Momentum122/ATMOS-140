@@ -3,7 +3,7 @@ A modular 3D printed , high airflow , air purifier inspired by the Nukit Tempest
 
 Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c251da93003ac/w/43ff5be8c02e848693c21e4e/e/00dfa6dea0bde43ec86d5f9d?renderMode=0&uiState=6b118ab2431e12604a3b673b
 
-![Assembly Render](media/Case-photo.png)
+![Assembly Render](Media/Case-photo.png)
 
 ## Key specifications 
 - **Filtration** : 2x '20x20x1"' MERV 13 HVAC Filters 
