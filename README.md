@@ -30,12 +30,13 @@ Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c
 - 1x LTRONIX   12V 3A DC Power Adapter
 - 2x 20 × 20" MERV 13 Pleated Filter
 - 12x Piece case (3d Printed)
-- 12x Support Legs (20x20x20mm 3d Printed)
+- 12x Support Legs (20x20x20mm 3d Printed) (optional)
 - 20x Joint Plates (40x15x4mm 3d Printed)
 - 4x L shape Joint ( 3d printed)
 - 1x Velcro strap
 - 48x 4.4mm Screws
-- 1x EDPM Foam gasket Tape 
+- 1x EDPM Foam gasket Tape
+- 2x Pre Filter (optional)
 
 # Bill of material(BOM) 
 
@@ -51,9 +52,10 @@ Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c
 | 8 | Foam Gasket Tape | 1 | ₹215 | ₹215 | [amazon.in](https://www.amazon.in/Bapna-Single-Sided-Gasket-length/dp/B076Z25N5S?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3OK7ZZ7CY6Q00) | To seal the Gaps |
 | 9 | Velcro Tape | 1 | ₹185 | ₹185 | [amazon.in](https://www.amazon.in/Aplinova-Velcro-Tape-Buckles-Management/dp/B0G5YDBP59?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A2N368LGD54PBY)
 | 10 | 3D Printed Parts | 48 | - | ₹8086.00 | [robu.in](https://robu.in/product/3d-printing-service1/) | Will be most likely less on printing legion |
-| | **SUBTOTAL** | | | **₹20,001** | | Estimated total build cost (~$215 USD at ~92.98 INR/USD) |
+| 11 | Pre Filter | 1 | ₹790 | ₹790 | [amazon.in](https://www.amazon.in/Filter-66%C3%9751%C3%970-5cm-Washable-Reusable-Samsung/dp/B0HDLRQRFD?source=ps-sl-shoppingads-lpcontext) | Recommend to increase life of the main filter |
+| | **SUBTOTAL** | | | **₹20721** | | Estimated total build cost (~$222.85 USD at ~92.98 INR/USD) |
 | | **LESS $200 USD DEDUCTION** | | | **-18596.11** | | Deducting $200 USD (~₹18,596.11 at ~92.98 INR/USD) from total (Forge grant) |
-| | **REMAINING COST** | | | **₹ 1404.89** | | Paid using Forge's direct project grant (~$15.11 USD) |
+| | **REMAINING COST** | | | **₹2124** | | Paid using Forge's direct project grant (~$15.11 USD) |
 
 # ASSEMBLY
 - Full build instructions on https://github.com/Momentum122/ATMOS-140/blob/main/Documents/Assembly-Guide.md
