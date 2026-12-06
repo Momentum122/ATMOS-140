@@ -1,16 +1,17 @@
 # ATMOS-140 
-A modular 3D printed , high airflow , air purifier inspired by the Nukit Tempest Project . This unit pairs **6 140mm static -pressure PWM fans** with **dual 20x20x1" MERV 13 filters** and an external speed controller to deliver quiet filtration for bedrooms up to ~350-600 sq. ft. . 
+A modular 3D printed , high airflow , air purifier inspired by the Nukit Tempest Project . This unit pairs **6 140mm static -pressure PWM fans** with **dual 20x20" MERV 13 filters** and an external speed controller to deliver quiet filtration for bedrooms up to ~350-600 sq. ft. . 
 
-Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c251da93003ac/w/43ff5be8c02e848693c21e4e/e/00dfa6dea0bde43ec86d5f9d?renderMode=0&uiState=6b118ab2431e12604a3b673b
+Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c251da93003ac/w/43ff5be8c02e848693c21e4e/e/00dfa6dea0bde43ec86d5f9d?renderMode=0&uiState=6b1579613f75ef399b5d5003
 
-![Assembly Render](Media/Case-photo.png)
+<img width="818" height="716" alt="image" src="https://github.com/user-attachments/assets/eba2ead5-f231-4db1-9094-fa917e2e27b1" />
+
 
 ## Key specifications 
-- **Filtration** : 2x '20x20x1"' MERV 13 HVAC Filters 
+- **Filtration** : 2x '20x20"' MERV 13 HVAC Filters 
 - **Fans** : 6x Arctic P14 Pro PST 140mm PWM fans ( 2 sides with 3 fans on each side
 - **Speed Control** : External ZORBES 4-pin 12V PWM Fan controller
 - **Power Input** : 12V DC ,3A (~2.1A max draw at 100% speed)
-- **Body**: 10 piece split 3D printed frame
+- **Body**: 12 piece split 3D printed frame
 
 ## Repository Structure 
 - CAD
@@ -27,21 +28,29 @@ Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c
 - 6x ARCTIC P14 PRO PST 140mm PWM Fan
 - 1x ZORBES 4-pin 12V PWN Fan Controller
 - 1x LTRONIX   12V 3A DC Power Adapter
-- 2x 20 × 20 × 1" MERV 13 Pleated Filter
-- 24x M5 Fan Screws ( possibly will require heatsink insert)
-- 20x M3 Screws for body ( possibly will require heatsink insert)
-- 10x 3D printed parts
+- 2x 20 × 20" MERV 13 Pleated Filter
+- 12x Piece case (3d Printed)
+- 12x Support Legs (20x20x20mm 3d Printed)
+- 20x Joint Plates (40x15x4mm 3d Printed)
+- 4x L shape Joint ( 3d printed)
+- 1x Velcro strap
+- 48x 4.4mm Screws
+- 1x EDPM Foam gasket Tape 
+
 # Bill of material(BOM) 
 
 | Item | Component Name | Qty | Unit Price (INR) | Total Price (INR) | Source / Link | Notes |
 | :---: | :--- | :---: | :---: | :---: | :--- | :--- |
 | 1 | ARCTIC P14 Pro PST 140mm PWM Fan (5-Pack) | 1 | ₹4,425 | ₹4,425 | [Amazon.in](https://www.amazon.in/gp/product/B0DPX94PSL?smid=AJ6SIZC8YQDZX&psc=1) | 5 fans (Bank A + 2 of Bank B) |
 | 2 | ARCTIC P14 Pro PST 140mm PWM Fan (Single) | 1 | ₹989 | ₹989 | [Amazon.in](https://www.amazon.in/gp/product/B0DPX4T9TK?smid=AJ6SIZC8YQDZX&psc=1) | 1 fan to complete the 6-fan setup |
-| 3 | LotFancy 20x20x1 Air Filter MERV 13 (4-Pack) | 1 | ₹12,772 | ₹12,772 | [Amazon.in](https://www.amazon.in/gp/product/B0BKSS1CRL?smid=A2PQ9TUK44FBRK&psc=1) | Uses 2 filters per build + 2 spares |
+| 3 | 500x500x150mm MERV 13 Air filter | 2 | ₹2,250 (excluding delivery and Taxes) | ₹4,500 | https://adityafilter.com/  | 1 for each side |
 | 4 | ZORBES 4-Pin 12V PWM Fan Controller (6-Port) | 1 | ₹564 | ₹564 | [Amazon.in](https://www.amazon.in/ZORBES%C2%AE-Controller-Supported-Adapter-Powered/dp/B0FMF9QHBL?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3S55Z3ML7GNN5) | External speed control dial for both 3-fan PWM banks |
 | 5 | LTRONIX 12V 3A SMPS Power Adapter (36W) | 1 | ₹476 | ₹476 | [Amazon.in](https://www.amazon.in/LTRONIX-Adapter-Striplight-Compatible-Devices/dp/B0G25RTZ1P?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3RVXALZCOKL5Y) | 5.5x2.5mm DC barrel plug power supply |
-| 6 | Screw Kit (M3/M3.5/M5) | 1 | ₹456 | ₹456 | — | Includes M5 fan mounting screws (fans also ship with 4 screws each) |
-| 7 | Custom 3D Printing Service (10 Frame Parts in PETG/PLA+) | 1 | ₹4,500 | ₹4,500 | [Robu.in](https://robu.in/product/online-3d-printing-service/) | Est. ~450–600g total across 10 frame segments |
+| 6 | M4 MS Nyloc Nut (25Pcs) | 3 | ₹138.00  | ₹414 | [robu.in](https://robu.in/product/easymech-ss-304-csk-countersunk-philips-head-m4-x-12-mm-bolt-25-pcs/) | Fans ship with screws so no need buy those  |
+| 7 | M4 MS Nyloc Nut (25Pcs) | 3 | ₹49.00  | ₹147.00 | [robu.in](https://robu.in/product/easymech-m4-ms-nyloc-nut-25pcs/) | |
+| 8 | Foam Gasket Tape | 1 | ₹215 | ₹215 | [amazon.in](https://www.amazon.in/Bapna-Single-Sided-Gasket-length/dp/B076Z25N5S?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3OK7ZZ7CY6Q00) | To seal the Gaps |
+| 9 | Velcro Tape | 1 | ₹185 | ₹185 | [amazon.in](https://www.amazon.in/Aplinova-Velcro-Tape-Buckles-Management/dp/B0G5YDBP59?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A2N368LGD54PBY)
+| 10 | 3D Printed Parts | 48 | - |  
 | | **SUBTOTAL** | | | **₹24,182** | | Estimated total build cost (~$260 USD at ~93.03 INR/USD) |
 | | **LESS $200 USD DEDUCTION** | | | **-₹18,605** | | Deducting $200 USD (~₹18,605 at ~93.03 INR/USD) from total (Forge grant) |
 | | **REMAINING COST** | | | **₹5,577** | | Paid using Forge's direct project grant (~$60 USD) |
