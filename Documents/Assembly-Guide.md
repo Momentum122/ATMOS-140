@@ -15,6 +15,7 @@ This Guide covers assemblign the 10 parts , installing the fans ,sealing open ar
 - **Screws**
 - **Velcro Strap**
 - **Foam Tape**
+- **Pre Filter**(optional)
 
 ## Step by Step Assembly
 ### Step 1 : Join the case
@@ -33,7 +34,8 @@ Note :- Make the sure Side which sucks air faces inwards.
 2. Plug the two pins of the top fans into the controller .
 3. Turn the speed dial to OFF.
 4. Plug the controller to the Power source and test it.
-### Step 5 : Install the filters 
+### Step 5 : Install the filters
+Note(optional): Put the Pre filter before the Main filter to remove dust and large object which helps make the life of the main filter longer. 
 1. Check the air flow direction arrow on the filter.
 2. Now strap the filters in with the arrow facing inwards using velcro straps.
 3. Seal Every Open hole using the tape.
