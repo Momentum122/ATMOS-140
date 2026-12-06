@@ -46,7 +46,7 @@ Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c
 | 3 | 500x500x150mm MERV 13 Air filter | 2 | ₹2,250 (excluding delivery and Taxes) | ₹4,500 | https://adityafilter.com/  | 1 for each side |
 | 4 | ZORBES 4-Pin 12V PWM Fan Controller (6-Port) | 1 | ₹564 | ₹564 | [Amazon.in](https://www.amazon.in/ZORBES%C2%AE-Controller-Supported-Adapter-Powered/dp/B0FMF9QHBL?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3S55Z3ML7GNN5) | External speed control dial for both 3-fan PWM banks |
 | 5 | LTRONIX 12V 3A SMPS Power Adapter (36W) | 1 | ₹476 | ₹476 | [Amazon.in](https://www.amazon.in/LTRONIX-Adapter-Striplight-Compatible-Devices/dp/B0G25RTZ1P?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3RVXALZCOKL5Y) | 5.5x2.5mm DC barrel plug power supply |
-| 6 | M4 MS Nyloc Nut (25Pcs) | 3 | ₹138.00  | ₹414 | [robu.in](https://robu.in/product/easymech-ss-304-csk-countersunk-philips-head-m4-x-12-mm-bolt-25-pcs/) | Fans ship with screws so no need buy those  |
+| 6 | M4 Countersunk Bolt(25Pcs) | 3 | ₹138.00  | ₹414 | [robu.in](https://robu.in/product/easymech-ss-304-csk-countersunk-philips-head-m4-x-12-mm-bolt-25-pcs/) | Fans ship with screws so no need buy those  |
 | 7 | M4 MS Nyloc Nut (25Pcs) | 3 | ₹49.00  | ₹147.00 | [robu.in](https://robu.in/product/easymech-m4-ms-nyloc-nut-25pcs/) | |
 | 8 | Foam Gasket Tape | 1 | ₹215 | ₹215 | [amazon.in](https://www.amazon.in/Bapna-Single-Sided-Gasket-length/dp/B076Z25N5S?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3OK7ZZ7CY6Q00) | To seal the Gaps |
 | 9 | Velcro Tape | 1 | ₹185 | ₹185 | [amazon.in](https://www.amazon.in/Aplinova-Velcro-Tape-Buckles-Management/dp/B0G5YDBP59?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A2N368LGD54PBY)
