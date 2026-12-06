@@ -50,10 +50,10 @@ Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c
 | 7 | M4 MS Nyloc Nut (25Pcs) | 3 | ₹49.00  | ₹147.00 | [robu.in](https://robu.in/product/easymech-m4-ms-nyloc-nut-25pcs/) | |
 | 8 | Foam Gasket Tape | 1 | ₹215 | ₹215 | [amazon.in](https://www.amazon.in/Bapna-Single-Sided-Gasket-length/dp/B076Z25N5S?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A3OK7ZZ7CY6Q00) | To seal the Gaps |
 | 9 | Velcro Tape | 1 | ₹185 | ₹185 | [amazon.in](https://www.amazon.in/Aplinova-Velcro-Tape-Buckles-Management/dp/B0G5YDBP59?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A2N368LGD54PBY)
-| 10 | 3D Printed Parts | 48 | - |  
-| | **SUBTOTAL** | | | **₹24,182** | | Estimated total build cost (~$260 USD at ~93.03 INR/USD) |
-| | **LESS $200 USD DEDUCTION** | | | **-₹18,605** | | Deducting $200 USD (~₹18,605 at ~93.03 INR/USD) from total (Forge grant) |
-| | **REMAINING COST** | | | **₹5,577** | | Paid using Forge's direct project grant (~$60 USD) |
+| 10 | 3D Printed Parts | 48 | - | ₹8086.00 | [robu.in](https://robu.in/product/3d-printing-service1/) | Will be most likely less on printing legion |
+| | **SUBTOTAL** | | | **₹20,001** | | Estimated total build cost (~$215 USD at ~92.98 INR/USD) |
+| | **LESS $200 USD DEDUCTION** | | | **-18596.11** | | Deducting $200 USD (~₹18,596.11 at ~92.98 INR/USD) from total (Forge grant) |
+| | **REMAINING COST** | | | **₹ 1404.89** | | Paid using Forge's direct project grant (~$15.11 USD) |
 
 # ASSEMBLY
 - Full build instructions on https://github.com/Momentum122/ATMOS-140/blob/main/Documents/Assembly-Guide.md
