@@ -11,5 +11,5 @@ Item,Component Name,Qty,Unit Price (INR),Total Price (INR),Source / Link,Notes
 10,3D Printed Parts,48,-,₹8086.00,https://robu.in/product/3d-printing-service1/,Will be most likely less on printing legion
 11,Pre Filter,1,₹790,₹790,https://www.amazon.in/Filter-66%C3%9751%C3%970-5cm-Washable-Reusable-Samsung/dp/B0HDLRQRFD?source=ps-sl-shoppingads-lpcontext,Used to trap Dust (2-pack / cut-to-fit for both sides)
 ,SUBTOTAL,,,₹20791,,Estimated total build cost (~$223.61 USD at ~92.98 INR/USD)
-,LESS $200 USD DEDUCTION,,,-18596.11,,Deducting $200 USD (~₹18,596.11 at ~92.98 INR/USD) from total (Forge grant)
+,LESS $200 USD DEDUCTION,,,-₹18596.11,,Deducting $200 USD (~₹18596.11 at ~92.98 INR/USD) from total (Forge grant)
 ,REMAINING COST,,,₹2194.89,,Paid using Forge's direct project grant (~$23.61 USD)
