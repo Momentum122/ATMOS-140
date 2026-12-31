@@ -1,10 +1,9 @@
 # ATMOS-140 
 A modular 3D printed , high airflow , air purifier inspired by the Nukit Tempest Project . This unit pairs **6 140mm static -pressure PWM fans** with **dual 20x20" MERV 13 filters** and an external speed controller to deliver quiet filtration for bedrooms up to ~350-600 sq. ft. . 
 
-Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c251da93003ac/w/43ff5be8c02e848693c21e4e/e/00dfa6dea0bde43ec86d5f9d?renderMode=0&uiState=6b1579613f75ef399b5d5003
+Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c251da93003ac/w/43ff5be8c02e848693c21e4e/e/8befa0dd485bbac0d6d3a9c0?renderMode=0&uiState=6b368ed09e4f43062dc634fe
 
-<img width="818" height="716" alt="image" src="https://github.com/user-attachments/assets/eba2ead5-f231-4db1-9094-fa917e2e27b1" />
-
+<img width="779" height="749" alt="image" src="https://github.com/user-attachments/assets/d8844872-a161-4889-86ef-18f735b77e62" />
 
 ## Key specifications 
 - **Filtration** : 2x '20x20"' MERV 13 HVAC Filters 
