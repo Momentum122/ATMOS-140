@@ -25,7 +25,7 @@ Check the interactive 3d Model at https://cad.onshape.com/documents/8871141fda0c
 
 ## CIRCUIT DIAGRAM
 
-<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/44a18a96-9c1d-4c0e-9d7e-c1e589085ce6" />
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/dfd1019e-c860-4ef9-9af4-1c543c6e9211" />
 
 
 ## MATERIALS
